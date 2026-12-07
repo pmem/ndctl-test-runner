@@ -10,6 +10,7 @@ All Unit Tests are run against Linus mainline release tags (vX.Y, vX.Y-rcN) usin
 
 | Kernel Tag | Date Tagged | Date Tested | Result |
 |------------|-------------|-------------|--------|
+| v7.4-rc6 | 2026-12-06 | 2026-12-07 | [<span style="color:green">pass</span>](https://github.com/pmem/ndctl-test-runner/actions/runs/47826541559) [3] |
 | v7.4-rc5 | 2026-11-29 | 2026-11-30 | [<span style="color:green">pass</span>](https://github.com/pmem/ndctl-test-runner/actions/runs/46427624655) [3] |
 | v7.4-rc4 | 2026-11-22 | 2026-11-23 | [<span style="color:green">pass</span>](https://github.com/pmem/ndctl-test-runner/actions/runs/45249257343) [3] |
 | v7.4-rc4 | 2026-11-22 | 2026-11-23 | [<span style="color:red">fail</span>](https://github.com/pmem/ndctl-test-runner/actions/runs/45233268734) [#23](https://github.com/pmem/ndctl-test-runner/issues/23) <span class="issue-status issue-closed">✓</span> |
