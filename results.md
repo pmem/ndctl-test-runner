@@ -82,6 +82,7 @@ Daily automated test runs against active development branches using the [ndctl p
 |----------|:--------------------:|:----------------------:|:-------------------------------------:|:------------------------------------:|:-----------------------------------:|
 | **Test Scope** | cxl | cxl | nvdimm/dax | nvdimm/dax | cxl/nvdimm/dax |
 |----------|:--------------------:|:----------------------:|:-------------------------------------:|:------------------------------------:|:-----------------------------------:|
+| 2026-12-17 | — | — | — | — | [<span style="color:green">pass</span>](https://github.com/pmem/ndctl-test-runner/actions/runs/49985494617) |
 | 2026-12-16 | — | — | — | — | — |
 | 2026-12-16 | — | — | — | — | — |
 | 2026-12-15 | [<span style="color:green">pass</span>](https://github.com/pmem/ndctl-test-runner/actions/runs/49627656528) | [<span style="color:green">pass</span>](https://github.com/pmem/ndctl-test-runner/actions/runs/49626659554) [3] | [<span style="color:green">pass</span>](https://github.com/pmem/ndctl-test-runner/actions/runs/49627518148) | [<span style="color:green">pass</span>](https://github.com/pmem/ndctl-test-runner/actions/runs/49626665129) | [<span style="color:green">pass</span>](https://github.com/pmem/ndctl-test-runner/actions/runs/49627287770) |
